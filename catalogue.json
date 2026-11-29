@@ -2590,12 +2590,12 @@
     }
   ],
   "live": {
-    "on": false,
-    "ended": true,
-    "title": "Sunday Service | 22 November 2026",
+    "on": true,
+    "ended": false,
+    "title": "Sunday Service | 29 November 2026",
     "host": "Roadmap Ministry International",
-    "youtubeId": "AmIr3TGI7Gg",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 22.11.2026",
+    "youtubeId": "aqDs7tuzTqw",
+    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 29.11.2026",
     "when": "08:00"
   },
   "events": [
@@ -2654,7 +2654,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "9d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2669,7 +2669,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "9d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2684,7 +2684,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Please keep me a seat for City Crusade (3–5 October 2026).",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2699,7 +2699,7 @@
       "from": "Prayer Desk",
       "title": "A prayer request",
       "preview": "Please pray for strength.",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2714,7 +2714,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Thank you",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2733,7 +2733,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Thank you, see you there!",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2752,7 +2752,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2767,7 +2767,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Please keep me a seat for City Crusade (3–5 October 2026).",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2782,7 +2782,7 @@
       "from": "Prayer Desk",
       "title": "Welcome to the desk",
       "preview": "Please pray for my family",
-      "time": "10d ago",
+      "time": "13 Nov 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
