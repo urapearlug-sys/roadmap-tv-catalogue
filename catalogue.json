@@ -2608,10 +2608,10 @@
   "live": {
     "on": true,
     "ended": false,
-    "title": "LIVE Sunday Service | 6 December 2026",
+    "title": "LIVE Sunday Service | 13 December 2026",
     "host": "Roadmap Ministry International",
-    "youtubeId": "GAqxXGFY9kE",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 06.12.2026",
+    "youtubeId": "497LzBId7DA",
+    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 13.12.2026",
     "when": "08:30 SAST"
   },
   "events": [
@@ -2666,11 +2666,11 @@
   ],
   "threads": [
     {
-      "id": "5aeb1d94-a623-4c9f-b4dc-1537bb65e80b",
+      "id": "de8ddfa0-5435-4a36-9ea8-48a2f7622383",
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "10h ago",
+      "time": "5d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2681,11 +2681,11 @@
       ]
     },
     {
-      "id": "de8ddfa0-5435-4a36-9ea8-48a2f7622383",
+      "id": "5aeb1d94-a623-4c9f-b4dc-1537bb65e80b",
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "1d ago",
+      "time": "7d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2700,7 +2700,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Thank you, see you there!",
-      "time": "1d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
