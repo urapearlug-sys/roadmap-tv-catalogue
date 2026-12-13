@@ -2621,12 +2621,12 @@
     }
   ],
   "live": {
-    "on": false,
-    "ended": true,
-    "title": "LIVE Sunday Service | 6 December 2026",
+    "on": true,
+    "ended": false,
+    "title": "LIVE Sunday Service | 13 December 2026",
     "host": "Roadmap Ministry International",
-    "youtubeId": "GAqxXGFY9kE",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 06.12.2026",
+    "youtubeId": "497LzBId7DA",
+    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 13.12.2026",
     "when": "08:30 SAST"
   },
   "events": [
