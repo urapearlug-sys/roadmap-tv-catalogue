@@ -2636,8 +2636,8 @@
     }
   ],
   "live": {
-    "on": false,
-    "ended": true,
+    "on": true,
+    "ended": false,
     "title": "LIVE Sunday Service | 20 December 2026",
     "host": "Roadmap Ministry International",
     "youtubeId": "f-OeMnAhxgQ",
