@@ -10,6 +10,21 @@
   ],
   "added": [
     {
+      "id": "live-replay-497LzBId7DA",
+      "title": "LIVE Sunday Service | 13 December 2026",
+      "host": "Roadmap Ministry International",
+      "category": "mass-prayer",
+      "minutes": 0,
+      "views": 0,
+      "trending": 120,
+      "uploaded": "2026-12-20",
+      "summary": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 13.12.2026",
+      "youtubeId": "497LzBId7DA",
+      "source": "console",
+      "recommended": true,
+      "reason": "Live replay"
+    },
+    {
       "id": "live-replay-GAqxXGFY9kE",
       "title": "LIVE Sunday Service | 6 December 2026",
       "host": "Roadmap Ministry International",
@@ -2621,12 +2636,12 @@
     }
   ],
   "live": {
-    "on": true,
-    "ended": false,
-    "title": "LIVE Sunday Service | 20 December 2026",
+    "on": false,
+    "ended": true,
+    "title": "LIVE Sunday Service | 13 December 2026",
     "host": "Roadmap Ministry International",
-    "youtubeId": "f-OeMnAhxgQ",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 20.12.2026",
+    "youtubeId": "497LzBId7DA",
+    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 13.12.2026",
     "when": "08:30 SAST"
   },
   "events": [
