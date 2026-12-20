@@ -2623,10 +2623,10 @@
   "live": {
     "on": true,
     "ended": false,
-    "title": "LIVE Sunday Service | 13 December 2026",
+    "title": "LIVE Sunday Service | 20 December 2026",
     "host": "Roadmap Ministry International",
-    "youtubeId": "497LzBId7DA",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 13.12.2026",
+    "youtubeId": "f-OeMnAhxgQ",
+    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 20.12.2026",
     "when": "08:30 SAST"
   },
   "events": [
@@ -2681,11 +2681,26 @@
   ],
   "threads": [
     {
+      "id": "95810871-6261-4350-b985-12c92a36c491",
+      "from": "Partner Care",
+      "title": "A word for Partner Care",
+      "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
+      "time": "22h ago",
+      "unread": false,
+      "unreadDesk": true,
+      "body": [
+        {
+          "text": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
+          "mine": true
+        }
+      ]
+    },
+    {
       "id": "de8ddfa0-5435-4a36-9ea8-48a2f7622383",
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "5d ago",
+      "time": "12d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2700,7 +2715,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "7d ago",
+      "time": "5 Dec 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2715,7 +2730,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Thank you, see you there!",
-      "time": "8d ago",
+      "time": "4 Dec 2026",
       "unread": false,
       "unreadDesk": true,
       "body": [
