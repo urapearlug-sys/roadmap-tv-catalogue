@@ -2656,14 +2656,7 @@
       "featured": true
     }
   ],
-  "updates": [
-    {
-      "id": "u1",
-      "when": "22 Sep",
-      "title": "Evening prayer is the front door",
-      "body": "Until the crusade, the evening mass prayer leads the app. Sunday’s sermon is pinned beside it, not instead of it."
-    }
-  ],
+  "updates": [],
   "partners": [
     {
       "id": "friend",
@@ -2682,7 +2675,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Good morning",
-      "time": "13m ago",
+      "time": "14m ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
