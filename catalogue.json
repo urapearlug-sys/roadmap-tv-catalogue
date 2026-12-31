@@ -2653,13 +2653,13 @@
     }
   ],
   "live": {
-    "on": false,
-    "ended": true,
-    "title": "LIVE Sunday Service | 27 December 2026",
+    "on": true,
+    "ended": false,
+    "title": "LIVE Crossover Service with Apostle David",
     "host": "Roadmap Ministry International",
-    "youtubeId": "AmNHluzdtNo",
-    "detail": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 27.12.2026",
-    "when": "08:30 SAST"
+    "youtubeId": "7FD42HJIY70",
+    "detail": "Roadmap Ministry International LIVE Crossover Service with Apostle David - 31.12.2026",
+    "when": "18:00 SAST"
   },
   "events": [
     {
