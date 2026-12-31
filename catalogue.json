@@ -12,6 +12,21 @@
   ],
   "added": [
     {
+      "id": "live-replay-AmNHluzdtNo",
+      "title": "LIVE Sunday Service | 27 December 2026",
+      "host": "Roadmap Ministry International",
+      "category": "mass-prayer",
+      "minutes": 0,
+      "views": 0,
+      "trending": 120,
+      "uploaded": "2026-12-31",
+      "summary": "Roadmap Ministry International LIVE Sunday Service with Apostle David - 27.12.2026",
+      "youtubeId": "AmNHluzdtNo",
+      "source": "console",
+      "recommended": true,
+      "reason": "Live replay"
+    },
+    {
       "id": "live-replay-f-OeMnAhxgQ",
       "title": "LIVE Sunday Service | 20 December 2026",
       "host": "Roadmap Ministry International",
@@ -2638,8 +2653,8 @@
     }
   ],
   "live": {
-    "on": true,
-    "ended": false,
+    "on": false,
+    "ended": true,
     "title": "LIVE Sunday Service | 27 December 2026",
     "host": "Roadmap Ministry International",
     "youtubeId": "AmNHluzdtNo",
@@ -2694,7 +2709,7 @@
       "from": "Events",
       "title": "Keep me a seat · City Crusade",
       "preview": "Good morning",
-      "time": "4d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2717,7 +2732,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2732,7 +2747,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2747,7 +2762,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2762,7 +2777,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "4d ago",
+      "time": "8d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
@@ -2777,7 +2792,7 @@
       "from": "Partner Care",
       "title": "A word for Partner Care",
       "preview": "I would like to talk about standing with the house as a partner. Please tell me what the church has set, and how the gift is used.",
-      "time": "8d ago",
+      "time": "12d ago",
       "unread": false,
       "unreadDesk": true,
       "body": [
